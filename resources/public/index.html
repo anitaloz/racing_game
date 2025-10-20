@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clojure Racing Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game-container">
+    <div id="ui">
+        <div id="player-info">
+            <h2>Racing Game</h2>
+            <div id="status">Connecting...</div>
+            <div id="stats">
+                <div>Speed: <span id="speed">0</span></div>
+                <div>Tires: <span id="tires">100</span>%</div>
+                <div>Lap: <span id="lap">0</span></div>
+            </div>
+        </div>
+        <div id="controls">
+            <button id="accelerate">Accelerate (↑)</button>
+            <button id="brake">Brake (↓)</button>
+            <button id="left">Left (←)</button>
+            <button id="right">Right (→)</button>
+            <button id="reset">Reset (R)</button>
+        </div>
+    </div>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+</div>
+<script src="js/client1.js"></script>
+</body>
+</html>

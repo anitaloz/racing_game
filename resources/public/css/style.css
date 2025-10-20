@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #2c3e50;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+#game-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#ui {
+    background: #34495e;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 200px;
+}
+
+#controls {
+    margin-top: 20px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+button:active {
+    background: #1f618d;
+}
+
+#gameCanvas {
+    border: 2px solid #34495e;
+    border-radius: 20px;
+    background: #27ae60;
+}
+
+#stats {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#stats div {
+    margin: 5px 0;
+}
